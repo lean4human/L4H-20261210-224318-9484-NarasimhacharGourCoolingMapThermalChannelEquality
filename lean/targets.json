@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-224318-9484-NarasimhacharGourCoolingMapThermalChannelEquality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every system satisfying the assumptions below, is the set of cooling maps equal to the set of low-temperature thermal operations in the exact ground-space model?\n\nA cooling map is a channel \\(\\Phi\\) on the system with a finite Kraus family \\((K_a)_{a=1}^{n}\\) such that\n$$\n\\Phi(X)=\\sum_{a=1}^{n} K_a X K_a^\\dagger,\n\\qquad\n\\sum_{a=1}^{n} K_a^\\dagger K_a=I_S.\n$$\nEach \\(K_a\\) is diagonal in the energy basis or has the form \\(c\\lvert E_j\\rangle\\langle E_k\\rvert\\) for some \\(c\\in\\mathbb C\\) and \\(1\\le j<k\\le d\\).\n\nA low-temperature thermal operation uses a finite-dimensional ancilla \\(A\\) of arbitrary dimension \\(m\\ge 1\\), with an arbitrary Hamiltonian \\(H_A\\). Let \\(P_G\\) project onto its full ground eigenspace \\(G\\) and let \\(g=\\dim G\\). In the idealization of equation (S2.1) the bath state is exactly \\(P_G/g\\). A unitary \\(U\\) on the joint system gives a thermal operation if\n$$\n[U,H_S\\otimes I_A+I_S\\otimes H_A]=0,\n\\qquad\n\\Phi(X)=\\operatorname{Tr}_A\\!\\left[U(X\\otimes P_G/g)U^\\dagger\\right]\n\\qquad (\\forall X\\in M_d(\\mathbb C)).\n$$\n\nObservation S2.1 gives the inclusion from thermal operations to cooling maps. The question asks whether every cooling map admits one such realization that reproduces the entire channel.",
+          "title": "Do cooling maps and low-temperature thermal operations form the same set of channels?",
+          "value": "Equality would characterize which entire quantum channels can be implemented by a single energy-conserving unitary with a ground-space bath. The same implementation would work for every input to the channel."
+        },
+        "zh": {
+          "statement": "对满足下列假设的每个系统，在精确基态空间模型中，冷却映射集合是否等于低温热操作集合？\n\n冷却映射是系统上具有有限 Kraus 算子族 \\((K_a)_{a=1}^{n}\\) 的信道 \\(\\Phi\\)，满足\n$$\n\\Phi(X)=\\sum_{a=1}^{n} K_a X K_a^\\dagger,\n\\qquad\n\\sum_{a=1}^{n} K_a^\\dagger K_a=I_S.\n$$\n每个 \\(K_a\\) 在能量本征基下为对角矩阵，或具有 \\(c\\lvert E_j\\rangle\\langle E_k\\rvert\\) 的形式，其中 \\(c\\in\\mathbb C\\) 且 \\(1\\le j<k\\le d\\)。\n\n低温热操作使用任意维数 \\(m\\ge 1\\) 的有限维辅助系统 \\(A\\)，其哈密顿量 \\(H_A\\) 任意。设 \\(P_G\\) 是到完整基态本征空间 \\(G\\) 的投影，且 \\(g=\\dim G\\)。在式（S2.1）的理想化模型中，热浴的初态精确取为 \\(P_G/g\\)。联合系统上的幺正算子 \\(U\\) 实现该热操作时满足\n$$\n[U,H_S\\otimes I_A+I_S\\otimes H_A]=0,\n\\qquad\n\\Phi(X)=\\operatorname{Tr}_A\\!\\left[U(X\\otimes P_G/g)U^\\dagger\\right]\n\\qquad (\\forall X\\in M_d(\\mathbb C)).\n$$\n\n观察 S2.1 已给出从热操作到冷却映射的包含关系。所问的是，每个冷却映射是否都有一种这样的实现，可以复现整个信道。",
+          "title": "冷却映射与低温热操作是否构成同一个信道集合？",
+          "value": "集合相等将刻画哪些完整的量子信道可以由单个能量守恒幺正算子和基态空间热浴实现。同一实现须适用于信道的每个输入。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Varun Narasimhachar",
+          "Gilad Gour"
+        ],
+        "locator": "Section 2, Gibbs-preserving operations, opening paragraph, p. 5. Supplementary Section S2.F, Cooling maps and thermal operations, paragraph immediately after Conjecture 1, p. S11 (PDF p. 18).",
+        "path": "README.md",
+        "prior_credit": "Varun Narasimhachar and Gilad Gour posed the channel-set question in the Results section. The abstract conjectures the cooling-to-thermal inclusion. Observation S2.1 establishes the thermal-to-cooling inclusion.",
+        "revision": "8b2846204378e89751dade83e7237f0ab378898e",
+        "sha256": "82cb0782e14710197666b25e97933b08205833c3add7c29d54a8a5eb696149c1"
+      },
+      "state": "preparing",
+      "target_digest": "129e1696f249fac8db05a97057277629886cd1609ac4ecd3cd9dde524e9ca410"
+    }
+  }
 }
