@@ -24,6 +24,30 @@
           "value": "集合相等将刻画哪些完整的量子信道可以由单个能量守恒幺正算子和基态空间热浴实现。同一实现须适用于信道的每个输入。"
         }
       },
+      "review": {
+        "boundary_cases": "一维系统自然满足能隙条件。正辅助维数保证至少一个基态；所有辅助能量相同会使初态成为全空间均匀混合态。",
+        "correspondence": {
+          "conclusion": "双条件等价于整个信道集合的相等，固定实现须适用于全体输入。观察 S2.1 给出热操作属于冷却映射，原文待决包含从冷却映射到热操作。",
+          "correspondence": "冷却成员资格由完备的 Kraus 算子和给出，热成员资格由全基态投影输入、联合幺正演化、能量守恒与辅助偏迹给出。",
+          "definitions": "补充节 S2.A 定义两类允许的冷却 Kraus 算子。正文式三与式四、补充材料 S1.4 至 S1.7 和 S2.1 至 S2.5 给出联合能量、能量守恒、归一化基态与热输出。",
+          "hypotheses": "系统正有限维且本征值严格递增，所有非零有向能隙的唯一性等价于各正能隙两两不同。辅助系统保留任意有限基态简并。",
+          "reviewer": "site-review-Vcg0ZfFBAVTvDBvJYJAocxhDJd5xOfCKsFKejT14Wd8",
+          "scope": "冻结稿采用精确有限维基态模型。论文在补充节 S2.F 紧接猜想一的段落说明，即使信道集合严格包含，逐态对仍可能可达。",
+          "source_statement": "Narasimhachar 与 Gour 正文第五页的 Gibbs-preserving operations 开头询问冷却映射集合与低温热操作集合是否相等。摘要提出冷却到热操作的包含。"
+        },
+        "dependencies": "数学对应依赖有限维谱定理、Kraus 表示的完全正保迹条件、矩阵共轭转置及偏迹。冻结 Lean 目标只导入 Mathlib。",
+        "domains": "系统和辅助空间均为正有限维，使用复矩阵与实能谱。选择各自厄米哈密顿量的能量本征基得到对角表示，辅助基变换可吸收到联合幺正算子中且不改变辅助偏迹。",
+        "evidence": {
+          "audit_sha256": "9de1e0d7898a9109cb0f99a2dffbea214b201c8142ae278a9567578e297afa85",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b7224470153351d121a357d0b194cadeaae2d1f249e3a03824c8db9f3d54f0e0"
+        },
+        "nonvacuity": "单位信道在两边均有实现。四能级能谱零、一、三、七满足严格递增与正能隙唯一，且承载固定反例。",
+        "preparer": "site-publication-8b2846204378e89751dade83e7237f0ab378898e",
+        "reviewer": "site-review-Vcg0ZfFBAVTvDBvJYJAocxhDJd5xOfCKsFKejT14Wd8",
+        "source_sha256": "82cb0782e14710197666b25e97933b08205833c3add7c29d54a8a5eb696149c1",
+        "target_digest": "129e1696f249fac8db05a97057277629886cd1609ac4ecd3cd9dde524e9ca410"
+      },
       "source": {
         "authors": [
           "Varun Narasimhachar",
@@ -35,7 +59,7 @@
         "revision": "8b2846204378e89751dade83e7237f0ab378898e",
         "sha256": "82cb0782e14710197666b25e97933b08205833c3add7c29d54a8a5eb696149c1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "129e1696f249fac8db05a97057277629886cd1609ac4ecd3cd9dde524e9ca410"
     }
   }
